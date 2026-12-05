@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+*.egg-info/
+
+# Tool caches
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Secrets: API keys, webhook URLs. Commit .env.example instead.
+.env
+.env.*
+!.env.example
+
+# Real logs contain visitors' IPs (personal data). Never commit them.
+*.log
+*.log.*
+*.gz
+logdata/
+# ...except sanitized fixtures used by the tests
+!tests/fixtures/*.log
+
+# Local databases (enrichment cache, events)
+*.db
+*.sqlite
+*.sqlite3
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store

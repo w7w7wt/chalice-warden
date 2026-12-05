@@ -1,0 +1,6 @@
+2026/11/16 09:14:43 [error] 304#304: *3914 access forbidden by rule, client: 172.18.0.3, server: _, request: "GET /.htpasswd HTTP/1.1", host: "example.com"
+2026/11/16 09:14:43 [error] 303#303: *3938 access forbidden by rule, client: 172.18.0.3, server: _, request: "GET /.htaccess HTTP/1.1", host: "example.com"
+2026/11/17 11:47:36 [error] 301#301: *335 access forbidden by rule, client: 172.18.0.3, server: _, request: "GET /.htpasswd HTTP/1.1", host: "example.com"
+2026/11/17 11:47:36 [error] 300#300: *328 access forbidden by rule, client: 172.18.0.3, server: _, request: "GET /.htaccess HTTP/1.1", host: "example.com"
+2026/11/18 07:35:24 [error] 301#301: *926 access forbidden by rule, client: 172.18.0.3, server: _, request: "GET /.htpasswd HTTP/1.1", host: "example.com"
+2026/11/18 07:35:24 [error] 301#301: *907 access forbidden by rule, client: 172.18.0.3, server: _, request: "GET /.htaccess HTTP/1.1", host: "example.com"
